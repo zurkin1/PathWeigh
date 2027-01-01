@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" role="img" aria-labelledby="t d" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">How PathWeigh scores a pathway</title>
+<desc id="d">Simplified EGFR pathway. Each gene has a probability of being highly expressed, each interaction gets an activity, and the average of the 9 interactions gives a pathway activity of 0.71.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6F8583"/></marker>
+<linearGradient id="g"><stop offset="0%" stop-color="#E8F4F1"/><stop offset="25%" stop-color="#B0CECB"/><stop offset="50%" stop-color="#78A9A4"/><stop offset="75%" stop-color="#40847E"/><stop offset="100%" stop-color="#085E58"/></linearGradient></defs>
+<rect x="1" y="1" width="1438" height="638" rx="20" fill="#FFFFFF" stroke="#D5DFDD" stroke-width="2"/>
+<text x="42" y="62" font-size="32" font-weight="700" fill="#16302E">How PathWeigh scores a pathway</text>
+<text x="42" y="96" font-size="20" fill="#5B706E">Simplified EGFR pathway in one sample, with example values</text>
+<path d="M158 215C205 215 190 295 226 295L278 295" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M402 295L478 295" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M598 295C645 295 635 190 678 190" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M598 295C645 295 635 400 678 400" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M798 190L878 190" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M998 190L1078 190" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M1198 190L1278 190" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M798 400L878 400" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M998 400L1078 400" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M158 375C205 375 190 295 226 295" fill="none" stroke="#6F8583" stroke-width="3"/>
+<path d="M840 492L840 412M825 411L855 411" fill="none" stroke="#C2413B" stroke-width="3.5"/>
+<text x="854" y="458" font-size="18" fill="#C2413B">inhibits</text>
+<rect x="40" y="187" width="120" height="56" rx="16" fill="#1E6D67" stroke="#0B5F59" stroke-width="2"/>
+<text x="100" y="212" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">EGF</text><text x="100" y="234" text-anchor="middle" font-size="17" fill="#FFFFFF">0.9</text>
+<rect x="40" y="347" width="120" height="56" rx="16" fill="#357C77" stroke="#0B5F59" stroke-width="2"/>
+<text x="100" y="372" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">EGFR</text><text x="100" y="394" text-anchor="middle" font-size="17" fill="#FFFFFF">0.8</text>
+<rect x="280" y="267" width="120" height="56" rx="16" fill="#1E6D67" stroke="#0B5F59" stroke-width="2"/>
+<text x="340" y="292" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">GRB2·SOS</text><text x="340" y="314" text-anchor="middle" font-size="17" fill="#FFFFFF">0.9</text>
+<rect x="480" y="267" width="120" height="56" rx="16" fill="#1E6D67" stroke="#0B5F59" stroke-width="2"/>
+<text x="540" y="292" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">RAS</text><text x="540" y="314" text-anchor="middle" font-size="17" fill="#FFFFFF">0.9</text>
+<rect x="680" y="162" width="120" height="56" rx="16" fill="#4B8B86" stroke="#0B5F59" stroke-width="2"/>
+<text x="740" y="187" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">RAF</text><text x="740" y="209" text-anchor="middle" font-size="17" fill="#FFFFFF">0.7</text>
+<rect x="880" y="162" width="120" height="56" rx="16" fill="#1E6D67" stroke="#0B5F59" stroke-width="2"/>
+<text x="940" y="187" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">MEK</text><text x="940" y="209" text-anchor="middle" font-size="17" fill="#FFFFFF">0.9</text>
+<rect x="1080" y="162" width="120" height="56" rx="16" fill="#357C77" stroke="#0B5F59" stroke-width="2"/>
+<text x="1140" y="187" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">ERK</text><text x="1140" y="209" text-anchor="middle" font-size="17" fill="#FFFFFF">0.8</text>
+<rect x="1280" y="162" width="120" height="56" rx="16" fill="#357C77" stroke="#0B5F59" stroke-width="2"/>
+<text x="1340" y="187" text-anchor="middle" font-size="20" font-weight="700" fill="#FFFFFF">MYC</text><text x="1340" y="209" text-anchor="middle" font-size="17" fill="#FFFFFF">0.8</text>
+<rect x="680" y="372" width="120" height="56" rx="16" fill="#78A9A4" stroke="#0B5F59" stroke-width="2"/>
+<text x="740" y="397" text-anchor="middle" font-size="20" font-weight="700" fill="#16302E">PI3K</text><text x="740" y="419" text-anchor="middle" font-size="17" fill="#16302E">0.5</text>
+<rect x="880" y="372" width="120" height="56" rx="16" fill="#8EB8B4" stroke="#0B5F59" stroke-width="2"/>
+<text x="940" y="397" text-anchor="middle" font-size="20" font-weight="700" fill="#16302E">AKT</text><text x="940" y="419" text-anchor="middle" font-size="17" fill="#16302E">0.4</text>
+<rect x="1080" y="372" width="120" height="56" rx="16" fill="#78A9A4" stroke="#0B5F59" stroke-width="2"/>
+<text x="1140" y="397" text-anchor="middle" font-size="20" font-weight="700" fill="#16302E">mTOR</text><text x="1140" y="419" text-anchor="middle" font-size="17" fill="#16302E">0.5</text>
+<rect x="780" y="492" width="120" height="56" rx="16" fill="#629A95" stroke="#C2413B" stroke-width="2"/>
+<text x="840" y="517" text-anchor="middle" font-size="20" font-weight="700" fill="#16302E">PTEN</text><text x="840" y="539" text-anchor="middle" font-size="17" fill="#16302E">0.6</text>
+<rect x="216" y="253" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="243" y="273" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.72</text>
+<rect x="413" y="253" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="440" y="273" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.90</text>
+<rect x="571" y="211" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="598" y="231" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.90</text>
+<rect x="571" y="349" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="598" y="369" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.90</text>
+<rect x="813" y="148" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="840" y="168" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.70</text>
+<rect x="1013" y="148" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="1040" y="168" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.90</text>
+<rect x="1213" y="148" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="1240" y="168" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.80</text>
+<rect x="813" y="358" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="840" y="378" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.20</text>
+<rect x="1013" y="358" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="1040" y="378" text-anchor="middle" font-size="18" font-weight="600" fill="#5C4300">0.40</text>
+<rect x="42" y="497" width="120" height="18" rx="5" fill="url(#g)" stroke="#0B5F59"/><text x="42" y="536" font-size="16" fill="#5B706E">0</text><text x="162" y="536" text-anchor="end" font-size="16" fill="#5B706E">1</text><text x="180" y="513" font-size="19" fill="#16302E">Gene: probability of high expression</text>
+<rect x="75" y="564" width="54" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/><text x="180" y="585" font-size="19" fill="#16302E">Interaction: inputs multiplied (inhibitors count as 1 − p)</text>
+<rect x="1010" y="484" width="390" height="116" rx="16" fill="#0B5F59"/><text x="1034" y="532" font-size="22" font-weight="700" fill="#FFFFFF">Pathway activity</text><text x="1034" y="564" font-size="18" fill="#D6EBE8">average of 9 interactions</text><text x="1376" y="560" text-anchor="end" font-size="50" font-weight="700" fill="#FFFFFF">0.71</text>
+</svg>

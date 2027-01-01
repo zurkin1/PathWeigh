@@ -1,0 +1,28 @@
+### Who uses it, and what breaks
+
+| Where | What happens without it |
+|---|---|
+| [v2/activity.py:115](v2/activity.py#L115) | `python activity.py` fails. Importing `calc_activity` still works |
+| [v2/benchmark.py:187](v2/benchmark.py#L187) | The GSEA benchmark fails, but that call is already commented out, and you've deleted two other files it needs |
+| [src/activity.py:581](src/activity.py#L581) | Nothing new: it looks in `src/data`, where the file doesn't exist, so it already fails |
+
+`sample_run.ipynb`, `rnaseq.ipynb`, `udp.py` and the v1 vs v2 comparison don't use it. Keep `output_activity.csv`, because that comparison reads it, and regenerating it would need this dataset.
+
+### How hard it is to download
+It's easy, but users need a free Synapse account. The file is [syn2325328](https://www.synapse.org/Synapse:syn2325328), `TCGACRC_expression-merged.tsv`. It comes from the [Colorectal Cancer Subtyping Consortium](https://www.synapse.org/Synapse:syn2623706) project rather than a DREAM challenge, though both are hosted on Synapse.
+
+Synapse lists it as open, with no approval needed, but anonymous downloads are blocked. Users can download it in the browser, or with an access token:
+
+```bash
+pip install synapseclient
+synapse get syn2325328
+```
+
+It's about 203 MB unzipped. The name matches your copy, but I couldn't confirm the contents are identical without logging in. Your copy's MD5 is `48335693339d54eceef4b57274cf8b75`, which you can compare with the one on the Synapse page.
+
+Two of the files you deleted are there too: the clinical data ([syn2325330](https://www.synapse.org/Synapse:syn2325330), as `.tsv` rather than your `.csv`) and the outlier list ([syn2374722](https://www.synapse.org/Synapse:syn2374722)). People would need both to reproduce the 0.635 accuracy in the v2 README.
+
+### Effect on repo size
+Deleting it makes a checkout 81 MB smaller, but full clones still download it from git history (your `.git` is 399 MB). Shrinking that means rewriting history and force-pushing, which disrupts existing clones and forks. Users can avoid most of it with `git clone --depth 1`.
+
+Want me to delete `TCGACRC_expression-merged.zip`, make both `activity.py` scripts print the download instructions when the file is missing, and add a short "Benchmark data" section to the v2 README?

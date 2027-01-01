@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 676" role="img" aria-labelledby="t d" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">How PathWeigh II scores a pathway</title>
+<desc id="d">An example pathway splits into two connected components. Each interaction is scored by its input, scaled down when input and output disagree. Component averages of 0.75 and 0.45 give a pathway activity of 0.60.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6F8583"/></marker><linearGradient id="g"><stop offset="0%" stop-color="#E8F4F1"/><stop offset="25%" stop-color="#B0CECB"/><stop offset="50%" stop-color="#78A9A4"/><stop offset="75%" stop-color="#40847E"/><stop offset="100%" stop-color="#085E58"/></linearGradient></defs>
+<rect x="1" y="1" width="1438" height="674" rx="20" fill="#FFFFFF" stroke="#D5DFDD" stroke-width="2"/>
+<text x="42" y="62" font-size="32" font-weight="700" fill="#16302E" text-anchor="start">How PathWeigh II scores a pathway</text>
+<text x="42" y="96" font-size="20" font-weight="400" fill="#5B706E" text-anchor="start">Simplified cancer pathway in one sample, with example values</text>
+<rect x="42" y="124" width="960" height="270" rx="16" fill="#F5F9F8" stroke="#D5DFDD" stroke-width="1.5"/>
+<rect x="42" y="414" width="600" height="220" rx="16" fill="#F5F9F8" stroke="#D5DFDD" stroke-width="1.5"/>
+<rect x="1026" y="124" width="372" height="270" rx="16" fill="#F5F9F8" stroke="#D5DFDD" stroke-width="1.5"/>
+<text x="62" y="156" font-size="19" font-weight="700" fill="#16302E" text-anchor="start">Component 1</text>
+<text x="62" y="446" font-size="19" font-weight="700" fill="#16302E" text-anchor="start">Component 2</text>
+<text x="62" y="376" font-size="19" font-weight="400" fill="#16302E" text-anchor="start">Average <tspan font-weight="700">0.75</tspan></text>
+<text x="62" y="616" font-size="19" font-weight="400" fill="#16302E" text-anchor="start">Average <tspan font-weight="700">0.45</tspan></text>
+<path d="M191 265H268" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M391 265C436 265 423 205 468 205" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M591 205H668" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M791 205H868" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M391 265C436 265 423 330 468 330" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M591 330H668" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M191 540H263M263 526V554" fill="none" stroke="#C2413B" stroke-width="3.5"/>
+<path d="M391 540C436 540 423 482 468 482" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<path d="M391 540C436 540 423 592 468 592" fill="none" stroke="#6F8583" stroke-width="3" marker-end="url(#a)"/>
+<rect x="70" y="237" width="120" height="56" rx="16" fill="#1E6D67" stroke="#0B5F59" stroke-width="2"/>
+<text x="130" y="262" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">EGFR</text>
+<text x="130" y="284" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="middle">0.9</text>
+<rect x="270" y="237" width="120" height="56" rx="16" fill="#1E6D67" stroke="#0B5F59" stroke-width="2"/>
+<text x="330" y="262" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">RAS</text>
+<text x="330" y="284" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="middle">0.9</text>
+<rect x="470" y="177" width="120" height="56" rx="16" fill="#357C77" stroke="#0B5F59" stroke-width="2"/>
+<text x="530" y="202" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">RAF</text>
+<text x="530" y="224" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="middle">0.8</text>
+<rect x="670" y="177" width="120" height="56" rx="16" fill="#357C77" stroke="#0B5F59" stroke-width="2"/>
+<text x="730" y="202" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">MEK</text>
+<text x="730" y="224" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="middle">0.8</text>
+<rect x="870" y="177" width="120" height="56" rx="16" fill="#BBD6D2" stroke="#0B5F59" stroke-width="2"/>
+<text x="930" y="202" font-size="20" font-weight="700" fill="#16302E" text-anchor="middle">ERK</text>
+<text x="930" y="224" font-size="17" font-weight="400" fill="#16302E" text-anchor="middle">0.2</text>
+<rect x="470" y="302" width="120" height="56" rx="16" fill="#4B8B86" stroke="#0B5F59" stroke-width="2"/>
+<text x="530" y="327" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">PI3K</text>
+<text x="530" y="349" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="middle">0.7</text>
+<rect x="670" y="302" width="120" height="56" rx="16" fill="#4B8B86" stroke="#0B5F59" stroke-width="2"/>
+<text x="730" y="327" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">AKT</text>
+<text x="730" y="349" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="middle">0.7</text>
+<rect x="70" y="512" width="120" height="56" rx="16" fill="#A5C7C3" stroke="#0B5F59" stroke-width="2"/>
+<text x="130" y="537" font-size="20" font-weight="700" fill="#16302E" text-anchor="middle">MDM2</text>
+<text x="130" y="559" font-size="17" font-weight="400" fill="#16302E" text-anchor="middle">0.3</text>
+<rect x="270" y="512" width="120" height="56" rx="16" fill="#357C77" stroke="#0B5F59" stroke-width="2"/>
+<text x="330" y="537" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">TP53</text>
+<text x="330" y="559" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="middle">0.8</text>
+<rect x="470" y="454" width="120" height="56" rx="16" fill="#4B8B86" stroke="#0B5F59" stroke-width="2"/>
+<text x="530" y="479" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">CDKN1A</text>
+<text x="530" y="501" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="middle">0.7</text>
+<rect x="470" y="564" width="120" height="56" rx="16" fill="#629A95" stroke="#0B5F59" stroke-width="2"/>
+<text x="530" y="589" font-size="20" font-weight="700" fill="#16302E" text-anchor="middle">BAX</text>
+<text x="530" y="611" font-size="17" font-weight="400" fill="#16302E" text-anchor="middle">0.6</text>
+<rect x="200" y="223" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="230" y="243" font-size="18" font-weight="600" fill="#5C4300" text-anchor="middle">0.90</text>
+<rect x="382" y="190" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="412" y="210" font-size="18" font-weight="600" fill="#5C4300" text-anchor="middle">0.88</text>
+<rect x="600" y="163" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="630" y="183" font-size="18" font-weight="600" fill="#5C4300" text-anchor="middle">0.80</text>
+<rect x="800" y="163" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="830" y="183" font-size="18" font-weight="600" fill="#5C4300" text-anchor="middle">0.39</text>
+<rect x="382" y="315" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="412" y="335" font-size="18" font-weight="600" fill="#5C4300" text-anchor="middle">0.83</text>
+<rect x="600" y="288" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="630" y="308" font-size="18" font-weight="600" fill="#5C4300" text-anchor="middle">0.70</text>
+<rect x="200" y="493" width="60" height="28" rx="14" fill="#FBE6E4" stroke="#C2413B" stroke-width="1.5"/>
+<text x="230" y="513" font-size="18" font-weight="600" fill="#8E2A25" text-anchor="middle">−0.18</text>
+<rect x="382" y="467" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="412" y="487" font-size="18" font-weight="600" fill="#5C4300" text-anchor="middle">0.78</text>
+<rect x="382" y="583" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="412" y="603" font-size="18" font-weight="600" fill="#5C4300" text-anchor="middle">0.74</text>
+<text x="990" y="262" font-size="17" font-weight="400" fill="#5B706E" text-anchor="end">Input 0.8, output 0.2:</text>
+<text x="990" y="284" font-size="17" font-weight="400" fill="#5B706E" text-anchor="end">0.80 scaled down to 0.39</text>
+<text x="1046" y="156" font-size="19" font-weight="700" fill="#16302E" text-anchor="start">Agreement scaling</text>
+<path d="M1078 188V346H1368" fill="none" stroke="#6F8583" stroke-width="1.5"/>
+<path d="M1078.0 196.0L1085.2 196.2L1092.5 196.7L1099.8 197.7L1107.0 199.0L1114.2 200.6L1121.5 202.6L1128.8 204.9L1136.0 207.5L1143.2 210.4L1150.5 213.6L1157.8 217.1L1165.0 220.7L1172.2 224.6L1179.5 228.6L1186.8 232.8L1194.0 237.1L1201.2 241.5L1208.5 246.0L1215.8 250.5L1223.0 255.0L1230.2 259.6L1237.5 264.1L1244.8 268.6L1252.0 273.0L1259.2 277.3L1266.5 281.6L1273.8 285.7L1281.0 289.7L1288.2 293.6L1295.5 297.3L1302.8 300.9L1310.0 304.3L1317.2 307.5L1324.5 310.6L1331.8 313.6L1339.0 316.3L1346.2 318.9L1353.5 321.3L1360.8 323.6L1368.0 325.7" fill="none" stroke="#0B5F59" stroke-width="4" stroke-linecap="round"/>
+<path d="M1252.0 346V273.0" stroke="#D9A21B" stroke-width="2" stroke-dasharray="5 4"/><circle cx="1252.0" cy="273.0" r="7" fill="#D9A21B" stroke="#FFFFFF" stroke-width="2"/>
+<text x="1386" y="232" font-size="17" font-weight="400" fill="#16302E" text-anchor="end">MEK → ERK: ×0.49</text>
+<text x="1070" y="202" font-size="16" font-weight="400" fill="#5B706E" text-anchor="end">1</text>
+<text x="1070" y="351" font-size="16" font-weight="400" fill="#5B706E" text-anchor="end">0</text>
+<text x="1223" y="376" font-size="16" font-weight="400" fill="#5B706E" text-anchor="middle">gap between input and output</text>
+<rect x="672" y="446" width="60" height="18" rx="5" fill="url(#g)" stroke="#0B5F59"/>
+<text x="672" y="484" font-size="15" font-weight="400" fill="#5B706E" text-anchor="start">0</text>
+<text x="732" y="484" font-size="15" font-weight="400" fill="#5B706E" text-anchor="end">1</text>
+<text x="748" y="461" font-size="18" font-weight="400" fill="#16302E" text-anchor="start">Gene: probability of “Up”</text>
+<rect x="672" y="516" width="60" height="28" rx="14" fill="#FFF4D6" stroke="#D9A21B" stroke-width="1.5"/>
+<text x="748" y="537" font-size="18" font-weight="400" fill="#16302E" text-anchor="start">Interaction: input × scaling</text>
+<rect x="672" y="577" width="60" height="28" rx="14" fill="#FBE6E4" stroke="#C2413B" stroke-width="1.5"/>
+<text x="748" y="598" font-size="18" font-weight="400" fill="#16302E" text-anchor="start">Inhibition: counts as negative</text>
+<rect x="1026" y="414" width="372" height="220" rx="16" fill="#0B5F59"/>
+<text x="1050" y="460" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">Pathway activity</text>
+<text x="1050" y="490" font-size="18" font-weight="400" fill="#D6EBE8" text-anchor="start">average of the two components</text>
+<text x="1050" y="596" font-size="84" font-weight="700" fill="#FFFFFF" text-anchor="start">0.60</text>
+</svg>
