@@ -27,7 +27,7 @@ PathWeigh II includes 311 curated pathways from KEGG and BioCarta. View the [ful
 
 1. **UDP Calculation**: probability of being in "Up" state
 For each gene across samples, fit a probability distribution to expression data assuming negative binomial distribution (RNA-seq)
-2. **Pathway Activity**: Use pathway topology as NetworkX directed [graph](https://github.com/zurkin1/TIS/tree/main/data/graphs) (`DiGraph`)
+2. **Pathway Activity**: Use pathway topology as NetworkX directed graph (`DiGraph`)
 3. **Belief Propagation**: Each interaction is scored by the UDP of its source genes, Gaussian-scaled down when the target genes disagree. Inhibitory interactions count as negative. Scores are averaged within each connected component of the pathway, and then across components.
 
 ## Installation
